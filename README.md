@@ -2,7 +2,7 @@
 
 # Hi, I’m Hucks.
 
-I build software for people working with places and the data behind them. At **ByteForge Hive**, that can mean turning a set of room captures into a property tour. At **SoftEdge Analytics**, it means helping an engineer trace a well schematic back to a field measurement.
+My name is **Aremu Mohammad Abiodun**. I build software for people working with places and the data behind them. At **ByteForge Hive**, that can mean turning a set of room captures into a property tour. At **SoftEdge Analytics**, it means helping an engineer trace a well schematic back to a field measurement.
 
 **[Explore my portfolio ↗](https://hucksapp.github.io/hucksWare/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/arabprince/) &nbsp; · &nbsp; [Codementor](https://www.codementor.io/@hucksapp) &nbsp; · &nbsp; [X](https://x.com/hucks_jake)
 
@@ -15,7 +15,7 @@ I build software for people working with places and the data behind them. At **B
 | **[Evalistra](https://beta.evalistra.byteforgehive.com/)** | A hiring workspace that brings assessments, interviews, and candidate results into one review. Available in beta. |
 | **[Pawscribe](https://github.com/HucksApp/pawscribe)** | A collaborative editor for code and documents, with real-time synchronization and file versioning. |
 
-[See Estovio, Nearby, Pawform, Owl Watch and Syllivo in the app collection →](https://hucksapp.github.io/hucksWare/#apps)
+[See Estovio, Nearby, Pawform, Owl Watch, Syllivo and SendIT in the app collection →](https://hucksapp.github.io/hucksWare/#apps)
 
 ## The companies
 
