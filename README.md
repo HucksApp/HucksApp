@@ -1,32 +1,36 @@
-<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-cover.jpg" width="100%" alt="Hucks — software developer and ethical hacker."></a>
+<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-coder-hacker.jpg" width="100%" alt="Hucks. Developer and ethical hacker. An illustrated operator at a keyboard, lit in amber and mint."></a>
 
-# I’m Hucks, a software developer and ethical hacker.
+# Hey, I’m Hucks 👋
 
-My name is **Aremu Mohammad Abiodun**. I studied mechanical engineering. I’ve written automation software for workshop machines, built a Unix shell in C, and worked on tools for planning wells. The same curiosity that draws me into a codebase also draws me into a packet capture.
+Give me a blank editor and a slightly unreasonable idea and I’m happy. I’m **Aremu Mohammad Abiodun**, a full-stack developer and ethical hacker with a soft spot for automating anything I’ve had to do twice. Lately I’ve been turning room photos into places you can walk through and building tools for the engineers who plan wells.
 
-**[Explore my builds](https://hucksapp.github.io/hucksWare/#work)** · **[Inside my security lab](https://hucksapp.github.io/hucksWare/#security)** · [LinkedIn](https://www.linkedin.com/in/arabprince/) · [Codementor](https://www.codementor.io/@hucksapp) · [X](https://x.com/hucks_jake)
+My old rule still holds up. *“Make it work, make it right, make it fun!”*
 
-## The hacker side
+**[Explore my portfolio](https://hucksapp.github.io/hucksWare/)** · [LinkedIn](https://www.linkedin.com/in/arabprince/) · [Codementor](https://www.codementor.io/@hucksapp) · [X](https://x.com/hucks_jake)
 
-I use **Kali Linux, Wireshark and Nmap** for authorized network and wireless assessments. I’m interested in reverse engineering and in what traffic reveals about the software that generated it. The portfolio includes a small DNS exchange you can open packet by packet.
+## The hacker in me
 
-## Selected builds
+Even when an app works, I want to know what happens out of sight. Where did that request actually go? Why did the program take that branch? I love the detective work, whether I’m following a conversation in Wireshark or stepping through a binary in my lab.
 
-| Project | What I’m building |
+[Take a look inside the lab](https://hucksapp.github.io/hucksWare/#security)
+
+## A few things I’ve built
+
+| Project | What you can do with it |
 | --- | --- |
-| **[Realtor Nova](https://hucksapp.github.io/hucksWare/realtor-nova.html)** | A property capture studio for organizing room photography, connecting 360° views, and reviewing 3D reconstructions against the original photos. |
-| **[WellSight](https://hucksapp.github.io/hucksWare/wellsight.html)** | An upstream energy workspace for planned and actual well schematics, daily operations, and production records. |
-| **[Evalistra](https://beta.evalistra.byteforgehive.com/)** | A hiring workspace that brings assessments, interviews, and candidate results into one review. Available in beta. |
-| **[Pawscribe](https://github.com/HucksApp/pawscribe)** | A collaborative editor for code and documents, with real-time synchronization and file versioning. |
+| **[Realtor Nova](https://hucksapp.github.io/hucksWare/realtor-nova.html)** | Turn a set of room photos and panoramas into a property tour, then check the reconstruction against the original shots. |
+| **[WellSight](https://hucksapp.github.io/hucksWare/wellsight.html)** | Put the planned well beside the one the crew actually drilled and trace the differences back to the field reports. |
+| **[Evalistra](https://beta.evalistra.byteforgehive.com/)** | Bring a candidate’s assessments, interviews and results together when it’s time to make a hiring decision. |
+| **[Pawscribe](https://github.com/HucksApp/pawscribe)** | Work on code or a document with someone else in real time and go back to an earlier version when you need it. |
 
-[See Estovio, Nearby, Pawform, Owl Watch, Syllivo and SendIT in the app collection](https://hucksapp.github.io/hucksWare/#apps)
+[Browse the rest of my projects](https://hucksapp.github.io/hucksWare/#apps)
 
-## Companies and experience
+## Where I’ve worked
 
 | Company | Work |
 | --- | --- |
-| <img src="https://hucksapp.github.io/hucksWare/assets/companies/byteforge-hive.png" width="126" alt=""> <br>**[ByteForge Hive](https://byteforgehive.com/)** | My studio for software products, including Realtor Nova and Evalistra. |
-| <img src="https://hucksapp.github.io/hucksWare/assets/companies/softedge.png" width="72" alt=""> <br>**[SoftEdge Analytics](https://hucksapp.github.io/hucksWare/#companies)** | Oil well and energy software, including WellSight. |
+| <img src="https://hucksapp.github.io/hucksWare/assets/companies/byteforge-hive.png" width="126" alt=""> <br>**[ByteForge Hive](https://byteforgehive.com/)** | My software studio, home to Realtor Nova and Evalistra. |
+| <img src="https://hucksapp.github.io/hucksWare/assets/companies/softedge.png" width="72" alt=""> <br>**[SoftEdge Analytics](https://hucksapp.github.io/hucksWare/#companies)** | Where I work on WellSight, from well schematics to daily field reports. |
 
 | Earlier work | Role and dates |
 | --- | --- |
@@ -37,12 +41,15 @@ I use **Kali Linux, Wireshark and Nmap** for authorized network and wireless ass
 
 [Read what I worked on in each role](https://hucksapp.github.io/hucksWare/#experience)
 
-## At the workbench
+## What’s on my workbench
 
-- **Systems languages** — C, C++, Rust and Go (Golang). My [Unix shell project](https://github.com/HucksApp/simple_shell) uses the POSIX API to launch and wait for child processes.
+My mechanical engineering background comes in handy when software has to describe something physical. For a different kind of hands-on work, there’s my [Unix shell in C](https://github.com/HucksApp/simple_shell). Getting a command to run and the prompt to come back tells you quite a bit about how Unix works.
 
-- **Interfaces** — React, TypeScript, Vue, and accessible web UI.
-- **APIs and data** — Python, Django, Node.js, and PostgreSQL.
-- **Systems** — Linux, Docker, CI/CD, and workflow automation.
+| What I’m working on | Tools I reach for |
+| --- | --- |
+| Systems programming | C, C++, Rust, Go (Golang) |
+| Interfaces and APIs | React, Vue, TypeScript, Node.js, Python, Django |
+| Data and automation | PostgreSQL, Linux, Docker, CI/CD |
+| White-hat security | Kali Linux, Wireshark, Nmap, wireless assessment, reverse engineering |
 
-Away from the keyboard, I’m usually making time for anime, manga, or a game.
+Away from the keyboard, I’m probably a few chapters into a manga or giving a boss fight one more try. If you’ve got an unusual build in mind, [come say hello](https://www.linkedin.com/in/arabprince/).
