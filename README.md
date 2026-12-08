@@ -1,4 +1,4 @@
-<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-coder-hacker.jpg" width="100%" alt="Hucks. Developer and ethical hacker. An illustrated operator at a keyboard, lit in amber and mint."></a>
+<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-cobalt.jpg" width="100%" alt="Hucks. Developer and ethical hacker. A black ceramic machine face with an amber eye and cobalt circuitry."></a>
 
 # Hey, I’m Hucks 👋
 
