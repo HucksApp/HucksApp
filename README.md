@@ -1,37 +1,30 @@
-## 👋 Hi there, I'm Hucks!
-### ✨ Fullstack Web Developer ✨| Automation | Crypto Currency Enthusiast 🪙 | Building, Coding, AI & Hacking Obsessed 💻
-I'm Hucks, a passionate Fullstack Software Developer who loves diving into tough software builds and pushing boundaries! 🔭 From frontend flair to backend brilliance, I craft solutions that are efficient, fun, and packed with innovation, while indulging my obsession with automation, AI and hacking.(white-hat, of course 😉).
+<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-cover.jpg" width="100%" alt="Hucks — Software engineer. Software for the real world."></a>
 
-> 🌟 "Make it work, make it right, make it fun!" 🌟
->> 🌟 "Every technological breakthrough begins with a simple idea, fueled by creativity and discipline." 🌟
- ### 🔥 What I Do:
- * Fullstack Development: Building dynamic web apps, APIs, and systems from scratch.
- * Automation Wizardry: Obsessed with automating workflows and creating tools that save time.
- * Hacking: Always up for tackling complex challenges in security and software architecture.
-### 🛠️ Tech Stack:
-```
-{
-  "Frontend": ["React", "Vue", "JavaScript", "HTML", "CSS"],
-  "Backend": ["Node.js", "Express", "Python", "Django", "Flask"],
-  "Databases": ["MongoDB", "PostgreSQL", "MySQL", "Firebase"],
-  "Others": [ "C", "C++", "Rust", "Golang" "Git", "Docker", "CI/CD Pipelines", "Linux", "Automation Tools", "Kali"]
-}
+# Hi, I’m Hucks.
 
-```
+I build software for people working with places and the data behind them. At **ByteForge Hive**, that can mean turning a set of room captures into a property tour. At **SoftEdge Analytics**, it means helping an engineer trace a well schematic back to a field measurement.
 
-### 🌍 Let's Connect!
-* 💼 [LinkedIn](https://www.linkedin.com/in/arabprince/)
-* 💡 [Codementor](https://www.codementor.io/@hucksapp)
-* 🔧 [GitHub](https://github.com/HucksApp)
-* 🕊 [Twitter](https://x.com/hucks_jake)
+**[Explore my portfolio ↗](https://hucksapp.github.io/hucksWare/)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/arabprince/) &nbsp; · &nbsp; [Codementor](https://www.codementor.io/@hucksapp) &nbsp; · &nbsp; [X](https://x.com/hucks_jake)
 
-### 🌱 When I’m not coding:
-* 🎬 I enjoy good anime and manga—I love the creativity and storytelling they bring.
-* 🎢 I’m all about extreme changes—whether in tech or life!
-* 🧠 I love solving problems and diving into difficult challenges—the tougher, the better!
-* 🎮 Turning this difficult builds into something fun and challenging.
-* 🕹️ And yeah, video games, nothing beats the thrill of a good game to unwind!
+## Selected builds
 
-🚀 Let’s build something extraordinary together!
+| Project | What I’m building |
+| --- | --- |
+| **[Realtor Nova](https://hucksapp.github.io/hucksWare/realtor-nova.html)** | A property capture studio for organizing room photography, connecting 360° views, and reviewing 3D reconstructions against the original photos. |
+| **[WellSight](https://hucksapp.github.io/hucksWare/wellsight.html)** | An upstream energy workspace for planned and actual well schematics, daily operations, and production records. |
+| **[Evalistra](https://beta.evalistra.byteforgehive.com/)** | A hiring workspace that brings assessments, interviews, and candidate results into one review. Available in beta. |
+| **[Pawscribe](https://github.com/HucksApp/pawscribe)** | A collaborative editor for code and documents, with real-time synchronization and file versioning. |
 
-Feel free to reach out if you want to collaborate, chat 💬 about tech, or just share some cool ideas! 😎
+[See Estovio, Nearby, Pawform, Owl Watch and Syllivo in the app collection →](https://hucksapp.github.io/hucksWare/#apps)
+
+## The companies
+
+**[ByteForge Hive](https://byteforgehive.com/)** is my software studio for work and everyday life. **[SoftEdge Analytics](https://hucksapp.github.io/hucksWare/#companies)** builds oil well and energy software, including WellSight.
+
+## At the workbench
+
+- **Interfaces** — React, TypeScript, Vue, and accessible web UI.
+- **APIs and data** — Python, Django, Node.js, and PostgreSQL.
+- **Systems** — Linux, Docker, CI/CD, and workflow automation.
+
+Away from the keyboard, I’m usually making time for anime, manga, or a game.
