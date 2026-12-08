@@ -1,4 +1,4 @@
-<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-cobalt.jpg" width="100%" alt="Hucks. Developer and ethical hacker. A black ceramic machine face with an amber eye and cobalt circuitry."></a>
+<a href="https://hucksapp.github.io/hucksWare/"><img src="assets/hucks-crimson.jpg" width="100%" alt="Hucks. Developer and ethical hacker. Itachi Uchiha at a keyboard, his crimson Sharingan lit by a monitor."></a>
 
 # Hey, I’m Hucks 👋
 
